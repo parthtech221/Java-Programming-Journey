@@ -1,0 +1,1 @@
+001	Write a program to print your name, age, city and education.
